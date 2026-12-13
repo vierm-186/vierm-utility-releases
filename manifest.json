@@ -1,0 +1,10 @@
+{
+  "name": "Vierm Utility_2.1.0_x64-setup.exe",
+  "version": "2.1.0",
+  "sha256": "2B9D7FFD8D2C1169F118D7926503871B7CB56DF81CC33994490AF022120A5728",
+  "size": 304953674,
+  "parts": 12,
+  "commit": "c2c809801e72e6c4cbbf556530e2af9c25ba37ba",
+  "date": "2026-12-13T09:46:38Z",
+  "message": "CI: artefak disimpan 3 hari dan kegagalan unggah tidak menggagalkan build"
+}
